@@ -1,0 +1,406 @@
+:root {
+  --bg: #0b0b0b;
+  --surface: #171513;
+  -surface-light: #211e1a;
+
+  --gold: #f5c542;
+  --gold-light: #ffe08a;
+  --dark-gold: #9d7414;
+  --brown: #2b2724;
+
+  --text: #f5f1e8;
+  --muted: #aaa49a;
+  --danger: #ff7b7b;
+
+  --border: rgba(245, 197, 66, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 2rem 1rem;
+
+  background:
+    radial-gradient(circle at top, rgba(157, 116, 20, 0.2), transparent 35%),
+    var(--bg);
+
+  color: var(--text);
+  font-family: "Roboto", sans;
+}
+
+header,
+main {
+  width: min(100%, 850px);
+  margin-inline: auto;
+}
+
+/* =========================
+   GOLD PRICE SECTION
+========================= */
+header {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+
+  background: rgba(23, 21, 19, 0.35);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+header h2 {
+  margin: 0 0 1.25rem;
+
+  text-align: center;
+  color: var(--gold);
+
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  letter-spacing: 0.04em;
+}
+
+.gold-prices-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+
+  gap: 1rem;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+.gold-price-item {
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 0.8rem 1rem;
+}
+.gold-price-item div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+
+  font: 0.85rem;
+}
+
+.price-label {
+  color: var(--muted);
+}
+.gold-price-item strong {
+  color: var(--gold);
+  font-size: 1rem;
+}
+.error-message {
+  padding: 1rem;
+
+  text-align: center;
+  color: var(--danger);
+}
+
+/* =========================
+   MAIN CARD
+========================= */
+
+main {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+
+  padding: clamp(1.5rem, 5vw, 2.5rem);
+  background: linear-gradient(
+    180deg,
+    rgba(43, 39, 36, 0.95),
+    rgba(23, 21, 19, 0.98)
+  );
+
+  border: 1px solid var(--border);
+  border-radius: 24px;
+
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 224, 138, 0.08);
+}
+
+.title {
+  margin: 0;
+
+  text-align: center;
+
+  font-family: "Saira Stencil One", serif;
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+  letter-spacing: 0.08em;
+  background: var(--gold);
+
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+main img {
+  width: min(100%, 220px);
+  margin: 0 auto;
+}
+
+/* =========================
+   CURRENT PRICE
+========================= */
+.price-info-container {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+
+  padding: 1.5rem;
+
+  border: 1px solid var(--border);
+  border-radius: 16px;
+
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.price-info-container p {
+  margin: 0;
+}
+
+.price {
+  color: var(--gold);
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  font-weight: 700;
+}
+
+.status {
+  position: absolute;
+  top: -15px;
+  left: 20px;
+  padding: 0.35rem 0.75rem;
+
+  border: 1px solid rgba(245, 197, 66, 0.2);
+  border-radius: 999px;
+
+  color: var(--gold-light);
+  font-size: 0.8rem;
+}
+
+/* =========================
+   FORM
+========================= */
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+form label {
+  color: var(--gold-light);
+  font-size: 0.9rem;
+}
+
+.input-container {
+  display: flex;
+}
+
+.currency {
+  display: grid;
+  place-items: center;
+
+  min-width: 55px;
+
+  border: 1px solid var(--gold-dark);
+  border-right: none;
+  border-radius: 12px 0 0 12px;
+
+  background: rgba(245, 197, 66, 0.08);
+
+  color: var(--gold);
+  font-size: 1.4rem;
+}
+input {
+  width: 100%;
+  padding: 1rem;
+
+  border: 1px solid var(--gold-dark);
+  border-radius: 0 12px 12px 0;
+
+  outline: none;
+
+  background: rgba(0, 0, 0, 0.2);
+
+  color: var(--text);
+  font-size: 1rem;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+input::placeholder {
+  color: var(--muted);
+}
+input:focus {
+  border-color: var(--gold);
+
+  box-shadow: 0 0 0 3px rgba(245, 197, 66, 0.1);
+}
+.invest-btn {
+  margin-top: 0.5rem;
+  padding: 1rem;
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, var(--gold-light), var(--gold));
+
+  color: #211b0c;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.invest-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 10px 25px rgba(245, 197, 66, 0.2);
+}
+
+.invest-btn:active {
+  transform: translateY(0);
+}
+
+.invest-btn:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+
+/* =========================
+   FOOTNOTE
+========================= */
+
+.footnote {
+  margin: 0;
+
+  text-align: center;
+
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+/* =========================
+   DIALOG
+========================= */
+
+dialog {
+  width: min(90%, 420px);
+  padding: 2rem;
+
+  border: 1px solid var(--gold-dark);
+  border-radius: 20px;
+
+  background: var(--surface);
+  color: var(--text);
+
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.6);
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(4px);
+}
+dialog h2 {
+  margin-top: 0;
+
+  color: var(--gold);
+  text-align: center;
+}
+
+dialog button {
+  display: block;
+
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 0.8rem;
+
+  border: none;
+  border-radius: 10px;
+
+  background: var(--gold);
+  color: #211b0c;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+/* =========================
+   Notification
+========================= */
+.notification {
+  position: fixed;
+  top: 1.5rem;
+  right: 1.5rem;
+
+  width: min(90%, 350px);
+
+  margin: 0;
+  padding: 1rem 1.25rem;
+
+  border: 1px solid #ff6b6b;
+  border-radius: 12px;
+
+  background-color: #2b1616;
+  color: #ffd6d6;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+
+  transform: translateX(120%);
+  opacity: 0;
+
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+}
+
+.notification.show {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.hidden {
+  display: none;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+  body {
+    padding: 1rem 0.75rem;
+  }
+
+  header {
+    padding: 1rem;
+  }
+
+  .gold-prices-container {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    border-radius: 18px;
+  }
+}

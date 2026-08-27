@@ -1,0 +1,16 @@
+{
+  "name": "golddigger",
+  "version": "1.0.0",
+  "description": "A simple node JS app. User can buy Gold",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon"
+  },
+  "author": "Naser Zia Neiazi",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

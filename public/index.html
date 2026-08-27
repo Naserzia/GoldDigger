@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta
+      name="description"
+      content="GoldDigger - Invest in gold with ease. Get live prices and make informed decisions."
+    />
+
+    <link rel="stylesheet" href="index.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Roboto:wght@100;300;400;500;700;900&family=Saira+Stencil+One&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>GoldDigger</title>
+  </head>
+
+  <body>
+    <header>
+      <h2>Latest Gold Price</h2>
+
+      <div class="gold-prices">
+        <ul class="gold-prices-container" id="gold-prices-container"></ul>
+      </div>
+    </header>
+
+    <main>
+      <h1 class="title">GoldDigger</h1>
+
+      <img src="./assets/images/gold.png" alt="Gold bars and nuggets" />
+
+      <section class="price-info-container">
+        <p>
+          £<span id="price-display" class="price" aria-live="assertive"
+            >----.--</span
+          >
+          / Oz*
+        </p>
+
+        <p id="connection-status" class="status" aria-live="polite">
+          Live Price 🟢
+        </p>
+      </section>
+
+      <!-- Investment form -->
+      <form id="investment-form">
+        <label for="investment-amount"> Amount to invest </label>
+
+        <div class="input-container">
+          <div class="currency">£</div>
+
+          <input
+            type="number"
+            id="investment-amount"
+            name="amount"
+            placeholder="100.00"
+            min="0"
+            step="0.01"
+            required
+          />
+        </div>
+
+        <button
+          type="submit"
+          id="invest-btn"
+          class="invest-btn"
+          aria-label="Invest in gold now"
+        >
+          Invest Now!
+        </button>
+      </form>
+
+      <!-- Investment confirmation dialog -->
+      <dialog
+        class="outputs"
+        id="investmentDialog"
+        aria-labelledby="dialog-title"
+        aria-describedby="investment-summary"
+      >
+        <h2 id="dialog-title">Investment Summary</h2>
+
+        <div id="investment-summary">
+          <p>
+            Investment Amount:
+            <strong id="dialog-investment-amount"></strong>
+          </p>
+
+          <p>
+            Gold Price:
+            <strong id="dialog-gold-price"></strong>
+          </p>
+
+          <p>
+            Gold Weight:
+            <strong id="dialog-gold-weight"></strong>
+            oz
+          </p>
+
+          <p>
+            Investment ID:
+            <strong id="dialog-investment-id"></strong>
+          </p>
+
+          <p>
+            Date:
+            <strong id="dialog-timestamp"></strong>
+          </p>
+
+          <p>You will receive your documentation shortly.</p>
+        </div>
+
+        <button
+          type="button"
+          id="close-dialog"
+          aria-label="Close investment confirmation"
+        >
+          OK
+        </button>
+      </dialog>
+
+      <p class="footnote">* 1 oz = 1 troy ounce of 24 Carat Gold</p>
+    </main>
+
+    <!-- Error notification -->
+    <p
+      class="notification hidden"
+      id="error-message"
+      role="alert"
+      aria-live="assertive"
+    ></p>
+
+    <script type="module" src="./js/index.js"></script>
+  </body>
+</html>
