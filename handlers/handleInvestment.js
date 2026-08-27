@@ -38,7 +38,6 @@ export const handleInvestment = async (req, res) => {
       await saveInvestment(investment);
 
       investmentEvents.emit("investment.created", investment);
-
       // Send success response
       sendJSONResponse(res, 201, {
         message: "Investment created successfully.",

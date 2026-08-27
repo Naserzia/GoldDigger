@@ -68,5 +68,180 @@
     "goldPrice": 3025,
     "goldWeight": 29.75206611570248,
     "timestamp": 1787834756357
+  },
+  {
+    "id": "de7a9b64-5087-4a92-9016-3a023907f69d",
+    "investmentAmount": 500,
+    "goldPrice": 3025,
+    "goldWeight": 0.1652892561983471,
+    "timestamp": 1787838017949
+  },
+  {
+    "id": "45b4cfcc-b930-46fd-b1c1-7eb81967aa4e",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787838105351
+  },
+  {
+    "id": "40d12337-3624-405b-91aa-40927e228dce",
+    "investmentAmount": 10000,
+    "goldPrice": 3025,
+    "goldWeight": 3.3057851239669422,
+    "timestamp": 1787838207852
+  },
+  {
+    "id": "804f5cca-9753-42ee-95c4-31bb38b08a0f",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787838271211
+  },
+  {
+    "id": "5387b857-7ad0-4565-82a4-8d785004b1ba",
+    "investmentAmount": 6000,
+    "goldPrice": 3025,
+    "goldWeight": 1.9834710743801653,
+    "timestamp": 1787838301562
+  },
+  {
+    "id": "36b85aab-37e0-47a6-b6b3-fabbc91f7e08",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787838326076
+  },
+  {
+    "id": "8344f63f-3780-40b6-b582-75631ec569a3",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787838407503
+  },
+  {
+    "id": "cbe0738d-14a8-4a93-8c0b-01ddd92cc53d",
+    "investmentAmount": 200,
+    "goldPrice": 3025,
+    "goldWeight": 0.06611570247933884,
+    "timestamp": 1787838543407
+  },
+  {
+    "id": "56fa6908-bea4-4ac7-a34a-307ed3369664",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787838645508
+  },
+  {
+    "id": "6cc34ebd-57b5-4467-a65a-28c8a3d99976",
+    "investmentAmount": 9000,
+    "goldPrice": 3025,
+    "goldWeight": 2.975206611570248,
+    "timestamp": 1787838728231
+  },
+  {
+    "id": "e3459a44-58fa-4e8e-8ff6-b5a74de6d101",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787838857375
+  },
+  {
+    "id": "d3a9851a-31f0-4b9d-9e29-4758a394ce86",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787839019244
+  },
+  {
+    "id": "0ef5b3d8-ba1c-4453-8341-ed50b86c92de",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787839181205
+  },
+  {
+    "id": "7b22e82f-d1e2-45dd-aac7-65bfc184d958",
+    "investmentAmount": 8000,
+    "goldPrice": 3025,
+    "goldWeight": 2.644628099173554,
+    "timestamp": 1787839264297
+  },
+  {
+    "id": "4b2a608c-12b7-480b-b17f-ce0fae589ad5",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787839480286
+  },
+  {
+    "id": "a10b44ce-769e-4f6a-95ed-241821692633",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787839546665
+  },
+  {
+    "id": "fd8d8ad2-d94a-4b4c-99e9-333898f224e1",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787840237910
+  },
+  {
+    "id": "d7af4f46-3360-40c7-bdba-6eb94c6cd1d4",
+    "investmentAmount": 4000,
+    "goldPrice": 3025,
+    "goldWeight": 1.322314049586777,
+    "timestamp": 1787840293547
+  },
+  {
+    "id": "a90aca94-7479-440d-b326-e53e29f3b308",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787840494909
+  },
+  {
+    "id": "aad1f270-8e35-40da-94fe-54d3e3571e0e",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787840614787
+  },
+  {
+    "id": "442ca41b-07d3-4635-8588-f3a887c98c58",
+    "investmentAmount": 70000,
+    "goldPrice": 3025,
+    "goldWeight": 23.140495867768596,
+    "timestamp": 1787840708524
+  },
+  {
+    "id": "76131162-feec-441a-8892-9bcf72e8ba61",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787840937610
+  },
+  {
+    "id": "d33b6885-e59f-40c4-9b21-982bea976824",
+    "investmentAmount": 100,
+    "goldPrice": 3025,
+    "goldWeight": 0.03305785123966942,
+    "timestamp": 1787840977747
+  },
+  {
+    "id": "947366c8-7e3f-4966-b650-181767eef608",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787841357586
+  },
+  {
+    "id": "3c0edeee-6c91-4ad9-97fd-108e636a60e7",
+    "investmentAmount": 5000,
+    "goldPrice": 3025,
+    "goldWeight": 1.6528925619834711,
+    "timestamp": 1787841590939
   }
 ]

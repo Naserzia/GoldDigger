@@ -45,5 +45,4 @@ const server = http.createServer(async (req, res) => {
 
 server.listen(PORT, () => {
   console.log(`GoldDigger server running on port ${PORT}`);
-  console.log(APIKEY);
 });
